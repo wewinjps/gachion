@@ -1,9 +1,10 @@
 /* GACHI ON — 모두가 같이 만드는 밝은 세상 — installable offline shell (own service worker, scope ./) */
-const CACHE = "gachion-v1";
+const CACHE = "gachion-v3";
 const CORE = [
   "./",
   "./index.html",
   "./manifest.json",
+  "./pwa-install.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon-180.png"
