@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="og-t og-d">
+ <title id="og-t">GACHI ON — 모두가 같이 만드는 밝은 세상</title>
+ <desc id="og-d">두 사람이 손을 맞잡고 새싹을 함께 키우는 GACHI ON(가치온)의 카카오톡·SNS 공유 카드. 한 줄 인사 + 10분 + 1명, 가장 작은 시작. 결제도 후원금도 앱을 거치지 않습니다.</desc>
+ <defs>
+  <linearGradient id="ogbg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#34D399"/>
+   <stop offset="0.46" stop-color="#059669"/>
+   <stop offset="1" stop-color="#064E3B"/>
+  </linearGradient>
+  <radialGradient id="ogglow" cx="0.26" cy="0.18" r="0.86">
+   <stop offset="0" stop-color="#6FEBBE" stop-opacity="0.34"/>
+   <stop offset="1" stop-color="#6FEBBE" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ogsun" cx="0.5" cy="0.5" r="0.5">
+   <stop offset="0" stop-color="#FFE4AD" stop-opacity="0.95"/>
+   <stop offset="0.35" stop-color="#FFCE7C" stop-opacity="0.55"/>
+   <stop offset="1" stop-color="#FFB24B" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ogshade" cx="0.5" cy="0.5" r="0.5">
+   <stop offset="0" stop-color="#023B2C" stop-opacity="0.42"/>
+   <stop offset="1" stop-color="#023B2C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ogsbg" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#34D399"/>
+   <stop offset="0.48" stop-color="#059669"/>
+   <stop offset="1" stop-color="#065F46"/>
+  </linearGradient>
+  <linearGradient id="ogleafA" x1="0.1" y1="0" x2="0.5" y2="1">
+   <stop offset="0" stop-color="#F6FFFB"/><stop offset="1" stop-color="#93EEC6"/>
+  </linearGradient>
+  <linearGradient id="ogleafB" x1="0.2" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#E2FFF1"/><stop offset="1" stop-color="#63DBA5"/>
+  </linearGradient>
+  <linearGradient id="ogwarm" x1="0" y1="0" x2="0.85" y2="1">
+   <stop offset="0" stop-color="#FFDCA6"/><stop offset="0.5" stop-color="#FCAE67"/><stop offset="1" stop-color="#EF8532"/>
+  </linearGradient>
+ </defs>
+
+ <rect width="1200" height="630" fill="url(#ogbg)"/>
+ <rect width="1200" height="630" fill="url(#ogglow)"/>
+ <circle cx="1010" cy="150" r="290" fill="url(#ogsun)"/>
+ <circle cx="1086" cy="112" r="7" fill="#FFF8E8" fill-opacity="0.9"/>
+ <circle cx="1118" cy="182" r="4" fill="#FFF8E8" fill-opacity="0.7"/>
+
+ <g transform="translate(66,118) scale(0.72)">
+  <rect width="512" height="512" rx="118" fill="url(#ogsbg)"/>
+  <rect width="512" height="512" rx="118" fill="url(#ogglow)"/>
+  <circle cx="398" cy="96" r="128" fill="url(#ogsun)"/>
+  <ellipse cx="272" cy="436" rx="196" ry="46" fill="url(#ogshade)"/>
+  <circle cx="180" cy="222" r="34" fill="#FFF8E8"/>
+  <path d="M180 256 C 154 260 138 284 134 328 L131 400 C 130 414 139 423 152 423 L 208 423 C 221 423 230 414 229 400 L 226 328 C 222 284 206 260 180 256 Z" fill="#FFF8E8"/>
+  <path d="M164 296 C 190 274 222 278 250 292" fill="none" stroke="#FFF8E8" stroke-width="27" stroke-linecap="round"/>
+  <circle cx="342" cy="248" r="29" fill="url(#ogwarm)"/>
+  <path d="M342 274 C 320 278 308 300 305 338 L303 398 C 302 410 310 418 322 418 L 362 418 C 374 418 382 410 381 398 L 379 338 C 376 300 364 278 342 274 Z" fill="url(#ogwarm)"/>
+  <path d="M360 306 C 334 288 300 288 270 296" fill="none" stroke="url(#ogwarm)" stroke-width="24" stroke-linecap="round"/>
+  <ellipse cx="252" cy="294" rx="20" ry="15" fill="#FFF8E8"/>
+  <ellipse cx="268" cy="298" rx="14" ry="11" fill="#F9A45C"/>
+  <path d="M260 284 C 260 258 261 236 263 216" fill="none" stroke="#A8F3CF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M262 244 C 224 246 196 220 190 180 C 232 174 258 198 264 236 Z" fill="url(#ogleafA)"/>
+  <path d="M266 226 C 300 218 324 192 328 154 C 288 152 266 176 263 214 Z" fill="url(#ogleafB)"/>
+  <path d="M262 214 C 258 190 262 172 272 158" fill="none" stroke="#BDF7DC" stroke-width="9" stroke-linecap="round" stroke-opacity="0.9"/>
+ </g>
+
+ <text x="500" y="196" font-family="Jua, 'Noto Sans KR', sans-serif" font-size="92" fill="#FFF8E8">Ga</text>
+ <rect x="628" y="158" width="54" height="18" rx="9" fill="#FBBF24"/>
+ <rect x="646" y="140" width="18" height="54" rx="9" fill="#FBBF24"/>
+ <text x="706" y="196" font-family="Jua, 'Noto Sans KR', sans-serif" font-size="92" fill="#FFF8E8">chi On</text>
+ <text x="504" y="252" font-family="Pretendard, 'Noto Sans KR', sans-serif" font-size="28" font-weight="800" fill="#A7F3D0">가치온 · GACHI ON</text>
+ <text x="504" y="310" font-family="Pretendard, 'Noto Sans KR', sans-serif" font-size="33" font-weight="700" fill="#EFFBF4">모두가 같이 만드는 밝은 세상</text>
+
+ <rect x="502" y="352" width="430" height="8" rx="4" fill="#FFF8E8" fill-opacity="0.28"/>
+ <text x="504" y="404" font-family="Pretendard, 'Noto Sans KR', sans-serif" font-size="24" font-weight="600" fill="#BDF7DC">한 줄 인사 + 10분 + 1명 — 0원으로 시작</text>
+
+ <rect x="502" y="440" width="366" height="66" rx="33" fill="#FFF8E8" fill-opacity="0.16"/>
+ <text x="530" y="482" font-family="Pretendard, 'Noto Sans KR', sans-serif" font-size="26" font-weight="700" fill="#FFF8E8">지금, 내 곁에서 시작하기</text>
+
+ <text x="504" y="578" font-family="Pretendard, 'Noto Sans KR', sans-serif" font-size="20" font-weight="700" fill="#7FE3BE">gachi.app · GACHI ON</text>
+ <text x="880" y="578" font-family="Pretendard, 'Noto Sans KR', sans-serif" font-size="18" font-weight="600" fill="#9FE9C8" fill-opacity="0.85">진심 봉사 · 1365·VMS 연동</text>
+</svg>
