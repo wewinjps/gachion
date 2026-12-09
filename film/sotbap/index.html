@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOTBAP — One button. One song. Every kitchen.</title>
+<meta name="description" content="A 49-second spec ad for an imaginary rice cooker brand: the little song every Korean kitchen knows. Chroma Awards Season 2 entry — Ad, Consumer Products.">
+<meta property="og:title" content="SOTBAP — One button. One song. Every kitchen.">
+<meta property="og:description" content="The rice cooker that plays the same little song in every kitchen.">
+<meta property="og:image" content="poster.jpg">
+<style>
+  :root{ --cream:#f4ead6; --ink:#12100d; --warm:#e7b46a; --line:#2b2a26; }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--ink);color:var(--cream);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:40px 22px 90px}
+  header{display:flex;flex-direction:column;gap:10px;margin-bottom:26px}
+  .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--warm);opacity:.9}
+  h1{font-size:clamp(28px,4.4vw,46px);margin:0;line-height:1.15;font-weight:800}
+  h1 span{display:block;font-size:clamp(14px,1.6vw,19px);font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:#cdbfa4;margin-top:10px}
+  .player{position:relative;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+  video{display:block;width:100%;height:auto}
+  .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px 28px;margin:30px 0 8px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .meta div b{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#a89a80;font-weight:600;margin-bottom:6px}
+  .meta div span{font-size:15px;color:#efe6d5}
+  section{margin-top:38px}
+  h2{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--warm);font-weight:600;margin:0 0 14px}
+  p{line-height:1.85;font-size:16px;color:#ded3bf;margin:0 0 14px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+  ol,ul{margin:0;padding-left:20px;line-height:1.9;font-size:15px;color:#ded3bf}
+  .vo{font-size:17px;line-height:2.1;color:#f2e8d6}
+  .download{display:inline-block;margin-top:18px;padding:12px 20px;border:1px solid #4a463c;border-radius:8px;color:var(--cream);text-decoration:none;font-size:14px;letter-spacing:.04em;margin-right:10px}
+  .download:hover{background:#1d1b17}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:#8e8371;line-height:1.9}
+  @media (max-width:720px){.cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">A spec ad for an imaginary brand · Chroma Awards Season 2, 2026</div>
+    <h1>SOTBAP <span>One button. One song. Every kitchen.</span></h1>
+  </header>
+
+  <div class="player">
+    <video controls playsinline poster="poster.jpg" preload="metadata">
+      <source src="sotbap_spec_ad_1080p.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <div class="meta">
+    <div><b>Category</b><span>Ad · Consumer Products</span></div>
+    <div><b>Length</b><span>0:49 · 16:9 · 1080p</span></div>
+    <div><b>Language</b><span>English voice-over, Korean brand name</span></div>
+    <div><b>Made</b><span>Haebom Studio (Haneul Kim), Korea, 2026</span></div>
+  </div>
+
+  <section>
+    <h2>The idea</h2>
+    <p>Every Korean kitchen ends the day the same way: one button, a wait, and then the little song the rice cooker plays when the rice is done. You press it in Seoul at six in the morning. You press it eleven thousand kilometres away, in a rented flat with the boxes still unpacked — and for three seconds, you are home.</p>
+    <p>SOTBAP (솥밥) is an imaginary brand, invented for this film. The product claim is deliberately modest, because the real claim is the one every rice cooker already makes without saying it: it is the sound a kitchen makes when someone is being fed.</p>
+  </section>
+
+  <section>
+    <h2>Voice-over</h2>
+    <p class="vo">
+      “Every Korean kitchen ends the day the same way.<br>
+      One button.<br>
+      Then the little song.<br>
+      I moved eleven thousand kilometres away. I bought the same one.<br>
+      It played.<br>
+      And for three seconds, I was home.<br>
+      Sotbap. One button. One song. Every kitchen.”
+    </p>
+  </section>
+
+  <section class="cols">
+    <div>
+      <h2>How it was made</h2>
+      <ul>
+        <li>Ten AI-generated stills, one art direction: sodium-warm interiors against cold window light, hands and objects only, no faces.</li>
+        <li>Each shot gets a slow 5% push or pull; hard cuts land on the voice-over beats.</li>
+        <li>Score and sound design synthesised from scratch for this film: piano and strings in A minor turning to C major under the end card, a button click, a steam hiss, and a six-note bell for the rice cooker's little song.</li>
+        <li>Voice-over: a single synthetic voice, English, no borrowed performance.</li>
+        <li>Edit, mix and end card: FFmpeg and Python, 1920×1080, 24 fps source pipeline at 30 fps output.</li>
+        <li>No stock footage, no third-party music, no logos, no real person's likeness. Every asset was made for this ad.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Credits</h2>
+      <ul>
+        <li>Written and directed — Haneul Kim</li>
+        <li>Images — generative AI, art direction by the director</li>
+        <li>Score and sound design — original, synthesised for this film</li>
+        <li>Voice — synthetic English narration</li>
+        <li>Edit, subtitles, mix — FFmpeg / Python</li>
+      </ul>
+    </div>
+  </section>
+
+  <a class="download" href="sotbap_spec_ad_1080p.mp4" download>Download the master (1080p)</a>
+  <a class="download" href="https://drive.google.com/file/d/1-xIb4j4Q-5qI6Am3rhp40KJC9QSZixM9/view">Mirror on Google Drive</a>
+
+  <footer>
+    A spec ad made for the Chroma Awards Season 2, Ad · Consumer Products. SOTBAP is not a real company; no product is for sale. © Haebom Studio, 2026. All rights reserved by the submitter.
+  </footer>
+</div>
+</body>
+</html>
