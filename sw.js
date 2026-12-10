@@ -1,5 +1,5 @@
 /* GACHI ON — 모두가 같이 만드는 밝은 세상 — installable offline shell (own service worker, scope ./) */
-const CACHE = "gachion-v6";
+const CACHE = "gachion-v7";
 const CORE = [
   "./",
   "./index.html",
