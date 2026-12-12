@@ -1,6 +1,7 @@
 /* GACHI ON — 모두가 같이 만드는 밝은 세상 — installable offline shell (own service worker, scope ./) */
-const CACHE = "gachion-v12-i1212";
+const CACHE = "gachion-v13-i1212b";
 const CORE = [
+  "./icon-install.js",
   "./",
   "./index.html",
   "./manifest.json",
